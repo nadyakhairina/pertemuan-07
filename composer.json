@@ -1,0 +1,13 @@
+{
+    "name": "nadyakhairina/perpustakaan",
+    "description": "Proyek Perpustakaan PBO Pertemuan 7 - Nadya Khairina (24.24.032832)",
+    "type": "project",
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
